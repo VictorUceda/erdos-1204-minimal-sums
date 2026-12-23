@@ -1,0 +1,2 @@
+k=7 mode=sum UB=66 opt=66 nsol=1 nodes=5 leaves=1 time=0.000
+SOL sum=66 max=20 : 0 2 6 8 12 18 20

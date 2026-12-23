@@ -1,0 +1,1 @@
+FIXED k=218 T=144296 counterexamples=0 nodes=758420238 cpu=387.80 LOWER_BOUND_PROVED

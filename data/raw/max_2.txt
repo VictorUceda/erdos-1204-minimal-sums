@@ -1,0 +1,2 @@
+k=2 mode=max UB=3 opt=2 nsol=1 nodes=2 leaves=1 time=0.000
+SOL sum=2 max=2 : 0 2

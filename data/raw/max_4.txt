@@ -1,0 +1,2 @@
+k=4 mode=max UB=9 opt=8 nsol=1 nodes=3 leaves=1 time=0.000
+SOL sum=16 max=8 : 0 2 6 8

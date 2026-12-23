@@ -1,0 +1,2 @@
+k=10 mode=max UB=33 opt=32 nsol=1 nodes=6 leaves=1 time=0.000
+SOL sum=166 max=32 : 0 2 6 12 14 20 24 26 30 32

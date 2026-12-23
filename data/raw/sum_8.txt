@@ -1,0 +1,2 @@
+k=8 mode=sum UB=92 opt=92 nsol=1 nodes=5 leaves=1 time=0.000
+SOL sum=92 max=26 : 0 2 6 8 12 18 20 26

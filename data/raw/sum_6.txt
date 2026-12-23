@@ -1,0 +1,2 @@
+k=6 mode=sum UB=46 opt=46 nsol=1 nodes=4 leaves=1 time=0.000
+SOL sum=46 max=18 : 0 2 6 8 12 18

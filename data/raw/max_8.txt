@@ -1,0 +1,2 @@
+k=8 mode=max UB=27 opt=26 nsol=1 nodes=7 leaves=1 time=0.000
+SOL sum=116 max=26 : 0 6 8 14 18 20 24 26

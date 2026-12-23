@@ -1,0 +1,2 @@
+k=12 mode=max UB=43 opt=42 nsol=1 nodes=8 leaves=1 time=0.000
+SOL sum=232 max=42 : 0 2 6 8 12 18 20 26 30 32 36 42

@@ -1,0 +1,2 @@
+k=19 mode=sum UB=666 opt=666 nsol=1 nodes=13 leaves=1 time=0.000
+SOL sum=666 max=78 : 0 2 6 8 12 18 20 26 30 32 36 42 48 50 56 62 68 72 78

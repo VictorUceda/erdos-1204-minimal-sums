@@ -1,0 +1,2 @@
+k=23 mode=sum UB=1036 opt=1036 nsol=1 nodes=17 leaves=1 time=0.000
+SOL sum=1036 max=98 : 0 2 6 8 12 18 20 26 30 32 36 42 48 50 56 62 68 72 78 86 90 96 98

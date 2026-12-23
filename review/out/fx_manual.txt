@@ -1,0 +1,9 @@
+# fixedorder runs done interactively (copied from terminal output, 2026-12-23 ~10:15-10:35)
+FIXED k=93 T=22474 counterexamples=0 nodes=81844 cpu=0.03 LOWER_BOUND_PROVED
+FIXED k=101 T=26942 counterexamples=0 nodes=151630 cpu=0.05 LOWER_BOUND_PROVED
+FIXED k=110 T=32502 counterexamples=0 nodes=338510 cpu=0.12 LOWER_BOUND_PROVED
+FIXED k=121 T=39926 counterexamples=0 nodes=729322 cpu=0.24 LOWER_BOUND_PROVED
+FIXED k=150 T=63976 counterexamples=0 nodes=6118850 cpu=2.77 LOWER_BOUND_PROVED
+FIXED k=160 T=73712 counterexamples=0 nodes=14257044 cpu=6.60 LOWER_BOUND_PROVED
+FIXED k=175 T=89896 counterexamples=0 nodes=51559792 cpu=25.68 LOWER_BOUND_PROVED
+# sanity (T = S(k)+1 must FAIL): k=93,121,150 -> FAILED (stopped at first) ; k=20,40,60,80 -> FAILED

@@ -1,0 +1,2 @@
+k=5 mode=sum UB=28 opt=28 nsol=1 nodes=3 leaves=1 time=0.000
+SOL sum=28 max=12 : 0 2 6 8 12
